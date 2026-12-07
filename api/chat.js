@@ -1,4 +1,4 @@
-api/
+
 // api/chat.js — runs on Vercel. Your API key stays here on the server, never in the browser.
 
 const MODEL = process.env.GEMINI_MODEL || "gemini-3.8-flash";
